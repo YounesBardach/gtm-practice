@@ -63,3 +63,15 @@ The project is pre-configured with a GTM container ID (`GTM-WH4NMHXX`). To use y
 1. **Create GTM Container**: Set up a new container in Google Tag Manager
 2. **Update Container ID**: Replace `GTM-WH4NMHXX` in `index.html` with your container ID
 3. **Deploy Container**: Publish your GTM container to make it live
+
+### GTM & GA4 Integration Screenshots:
+
+<p align="center">
+  <img src="https://i.postimg.cc/d39MgnZg/container.png" alt="GTM Custom Website Container" width="700" />
+</p>
+<p align="center">
+  <img src="https://i.postimg.cc/sDVC5Ftz/ga4-integration.png" alt="GA4 Debug View" width="700" />
+</p>
+<p align="center">
+  <img src="https://i.postimg.cc/wvhnsF23/shopify-integration.png" alt="GTM Shopify Integration" width="700" />
+</p>
